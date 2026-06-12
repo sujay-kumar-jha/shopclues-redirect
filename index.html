@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>ShopClues Redirect</title>
+<script>
+window.onload = function () {
+    var ua = navigator.userAgent || navigator.vendor || window.opera;
+
+    if (/android/i.test(ua)) {
+        window.location.replace(
+            "https://play.google.com/store/apps/details?id=com.shopclues&hl=en_IN"
+        );
+    } else if (/iPad|iPhone|iPod/.test(ua) && !window.MSStream) {
+        window.location.replace(
+            "https://apps.apple.com/in/app/shopclues/id994486085"
+        );
+    } else {
+        window.location.replace(
+            "https://www.shopclues.com"
+        );
+    }
+};
+</script>
+</head>
+<body>
+<p>Redirecting...</p>
+</body>
+</html>
